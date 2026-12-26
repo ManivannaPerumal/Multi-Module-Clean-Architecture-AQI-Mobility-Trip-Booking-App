@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">AndroidApp</string>
+    <string name="map_center_pin">Map center</string>
+    <string name="aqi_label">aqi</string>
+    <string name="aqi_unknown">0</string>
+    <string name="slot_a">A</string>
+    <string name="slot_b">B</string>
+    <string name="action_set_a">Set A</string>
+    <string name="action_set_b">Set B</string>
+    <string name="action_book">Book</string>
+    <string name="action_next">Next</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_back">Back</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_confirm_description">Confirm nickname</string>
+    <string name="action_continue_description">Continue</string>
+    <string name="nickname_placeholder">nickname</string>
+    <string name="value_not_set">-</string>
+    <string name="price_label">price</string>
+    <string name="history_total_count">Total Count</string>
+    <string name="history_total_price">Total Price</string>
+    <string name="cache_empty">No saved locations yet. Set a point on the map first.</string>
+    <string name="error_network">Unable to load data. Check your connection and try again.</string>
+    <string name="error_not_found">This place could not be found.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+</resources>

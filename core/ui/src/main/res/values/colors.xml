@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="aqi_label">#FF67696A</color>
+    <color name="history_stat_label">#FF7C7E80</color>
+    <color name="slot_chip_background">#FFF2F5F7</color>
+    <color name="book_button">#FFFFC400</color>
+    <color name="book_button_text">#FF000000</color>
+    <color name="map_panel_background">#FFFFFFFF</color>
+    <color name="nickname_field_border">#FFD9DDE0</color>
+    <color name="booking_divider">#FFE0E0E0</color>
+    <color name="safe_area">#FF008DC5</color>
+</resources>
