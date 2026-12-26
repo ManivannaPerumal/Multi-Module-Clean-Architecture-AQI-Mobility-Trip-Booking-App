@@ -1,0 +1,15 @@
+# Gradle build cache & output
+/.gradle/
+/build/
+
+# Local configuration & Secrets
+/local.properties
+/secrets.properties
+
+# Android Studio / IntelliJ IDEA
+/.idea/
+*.iml
+
+# Kotlin / OS
+/.kotlin/
+.DS_Store
